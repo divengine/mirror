@@ -1,7 +1,7 @@
 {
     "name": "divengine/mirror",
     "license": "GPL-3.0-or-later",
-    "description": "Div PHP Mirror",
+    "description": "Divengine PHP Mirror",
     "keywords": [
         "remote procedure call",
         "class generator",

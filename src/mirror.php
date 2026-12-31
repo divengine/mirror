@@ -3,7 +3,7 @@
 namespace divengine;
 
 /**
- * [[]] Div PHP Mirror
+ * [[]] Divengine PHP Mirror
  * 
  * A PHP library for exposing and calling functions and classes remotely.
  * 

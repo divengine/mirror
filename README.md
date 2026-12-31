@@ -1,4 +1,4 @@
-# Div PHP Mirror
+# Divengine PHP Mirror
 
 `mirror` is a PHP library that allows you to access and invoke remote classes and functions as if they were local. By exposing classes and functions on a remote server, and generating their mirrored counterparts on the client, this library provides a seamless way to work with remote entities through serialized communication.
 
@@ -56,7 +56,7 @@ $call = mirror::receiveCall();
 
 ## Installation
 
-To install Div PHP Mirror, you can use Composer (or other relevant instructions depending on your setup):
+To install Divengine PHP Mirror, you can use Composer (or other relevant instructions depending on your setup):
 
 ```bash
 composer require divengine/mirror
@@ -64,7 +64,7 @@ composer require divengine/mirror
 
 ## Contributing
 
-Contributions are welcome! Feel free to submit issues or pull requests to help improve Div PHP Mirror.
+Contributions are welcome! Feel free to submit issues or pull requests to help improve Divengine PHP Mirror.
 
 ## Documentation
 
